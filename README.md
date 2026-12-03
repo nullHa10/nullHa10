@@ -12,7 +12,7 @@
   <a href="https://github.com/nullHa10">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://portfoliohashem.netlify.app">
+  <a href="https://hashem3mran.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-2A9D8F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -149,7 +149,7 @@ I enjoy solving complex problems, working with data, learning new technologies, 
     <img src="https://img.shields.io/badge/GitHub-nullHa10-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub profile" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://portfoliohashem.netlify.app">
+  <a href="https://hashem3mran.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2A9D8F?style=for-the-badge&logo=netlify&logoColor=white&labelColor=0D1117" alt="Portfolio website" />
   </a>
 </div>
